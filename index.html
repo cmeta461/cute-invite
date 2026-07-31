@@ -183,6 +183,8 @@
     transition:transform .2s cubic-bezier(.34,1.56,.64,1), box-shadow .25s ease, left .35s cubic-bezier(.34,1.56,.64,1), top .35s cubic-bezier(.34,1.56,.64,1);
   }
   button:active{transform:scale(.94);}
+  button:focus{outline:none;}
+  button:focus-visible{outline:2px solid var(--pink);outline-offset:2px;}
 
   #yesBtn{
     background:linear-gradient(135deg,#ff8fab,#ff5c8a 60%,var(--pink-deep));
@@ -698,6 +700,7 @@
   }
 
   function openDatePanel(){
+    closeTimeList();
     renderCalendar();
     datePanel.hidden = false;
     dateBtn.setAttribute('aria-expanded', 'true');
@@ -758,6 +761,7 @@
   }
 
   function openTimeList(){
+    closeDatePanel();
     timeList.hidden = false;
     timeBtn.setAttribute('aria-expanded', 'true');
     const sel = timeList.querySelector('.selected');
