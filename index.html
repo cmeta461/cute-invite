@@ -184,7 +184,7 @@
   }
   button:active{transform:scale(.94);}
   button:focus{outline:none;}
-  button:focus-visible{outline:2px solid var(--pink);outline-offset:2px;}
+  button:focus-visible{outline:1.5px solid var(--pink);outline-offset:0;}
 
   #yesBtn{
     background:linear-gradient(135deg,#ff8fab,#ff5c8a 60%,var(--pink-deep));
@@ -311,6 +311,12 @@
     box-shadow:0 6px 14px rgba(0,0,0,.08);
   }
   .btn-ghost:hover{transform:translateY(-2px);}
+  #finalConfirmBtn{
+    background:linear-gradient(135deg,#ff8fab,var(--pink-deep));
+    color:#fff;
+    box-shadow:0 10px 22px rgba(224,80,122,.4);
+  }
+  #finalConfirmBtn:hover{transform:translateY(-2px) scale(1.02);}
 
   /* --- fancy time picker --- */
   .picker{position:relative;min-width:0;}
